@@ -1,9 +1,5 @@
-git checkout -b add-chainguard-checks
-mkdir -p .chainguard
-cat > .chainguard/ci.yaml <<'EOF'
 version: 1
 environment: {}
 checks:
   hello:
     cmd: ls -la
-EOF
